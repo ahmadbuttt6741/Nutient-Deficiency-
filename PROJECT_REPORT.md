@@ -1,7 +1,7 @@
 # AI Based Plant Nutrients Deficiency Detection
 
 **Project Documentation & Comprehensive Technical Report**  
-**Initiative:** Department of Botany Academic Research & Precision Agriculture  
+**Initiative:** Department of Computer Science Academic Research & Precision Agriculture  
 **System Designation:** AgriVision AI Diagnostic Platform  
 **Technology Partner:** Nanstack  
 **Publication Date:** November 2026  
@@ -414,7 +414,7 @@ flowchart TD
 2. **Accessible Native Streamlit Control Mapping:**
    Directly coordinates with Streamlit's native `stExpandSidebarButton` and `stSidebarCollapseButton` components while eliminating developer toolbars (Deploy, Rerun, Settings).
 3. **Clean Institutional Attribution:**
-   Features the **Department of Botany** academic research badge prominently, while maintaining a single, clean credit to **Nanstack** at the bottom of the page without hyperlinks.
+   Features the **Department of Computer Science** academic research badge prominently, while maintaining a single, clean credit to **Nanstack** at the bottom of the page without hyperlinks.
 4. **Responsive Dual Input Modalities:**
    Supports drag-and-drop file uploading (JPEG, PNG, WEBP up to 25MB) as well as live mobile camera capture for direct in-field leaf inspection.
 
@@ -489,9 +489,9 @@ The **AI Based Plant Nutrients Deficiency Detection** platform successfully brid
 the platform provides researchers, growers, and agronomists with an accessible tool for early nutritional intervention, mitigating yield losses and advancing sustainable agriculture.
 
 ### Academic Acknowledgments
-- **Department of Botany:** For agronomic symptom validation, botanical literature curation, and pathological review of target classes.
+- **Department of Computer Science:** For machine learning model development, computer vision architecture, and software engineering.
 - **Nanstack:** For technical architecture, engineering collaboration, and cloud deployment assistance.
 - **Agricultural Research Community & Open Data Initiatives:** For making foundational crop leaf datasets available for research in precision digital agriculture.
 
 ---
-*Report compiled and verified by the AgriVision AI Lead Research & Development Team, Department of Botany, November 2026.*
+*Report compiled and verified by the AgriVision AI Lead Research & Development Team, Department of Computer Science, November 2026.*

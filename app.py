@@ -1050,7 +1050,7 @@ def render_landing_page(uon_logo_b64: str, nanstack_logo_b64: str):
         <div style="display:flex; align-items:center; gap:14px;">
             <img src="data:image/png;base64,{uon_logo_b64}" style="height:56px; width:auto; object-fit:contain; border-radius:6px;" alt="University of Narowal Logo" />
             <div>
-                <h2 style="margin:0; font-size:1.35rem; font-weight:800; color:#0f172a; letter-spacing:-0.02em; line-height:1.2;">Department Of Botany</h2>
+                <h2 style="margin:0; font-size:1.35rem; font-weight:800; color:#0f172a; letter-spacing:-0.02em; line-height:1.2;">Department Of Computer Science</h2>
                 <p style="margin:2px 0 0 0; font-size:0.92rem; font-weight:700; color:#059669; letter-spacing:0.01em;">University Of Narowal</p>
             </div>
         </div>
@@ -1237,7 +1237,7 @@ def render_landing_page(uon_logo_b64: str, nanstack_logo_b64: str):
     # Landing Page Footer (Company name once at page bottom, no link)
     st.markdown(f"""
     <div style="margin-top:3rem; padding:1.5rem; border-top:1px solid #e2e8f0; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; font-size:0.85rem; color:#64748b;">
-        <div>© 2026 <b>Department of Botany</b> • AgriVision AI Platform</div>
+        <div>© 2026 <b>Department of Computer Science</b> • AgriVision AI Platform</div>
         <div style="font-weight:600; color:#475569;">
             Engineered & Developed by <span style="color:#0f172a; font-weight:700;">Nanstack</span>
         </div>
@@ -1266,7 +1266,7 @@ def render_protected_dashboard(uon_logo_b64: str, nanstack_logo_b64: str, user: 
             <div style="display:flex; align-items:center; gap:12px;">
                 <img src="data:image/png;base64,{uon_logo_b64}" style="height:44px; width:auto; object-fit:contain; border-radius:4px;" alt="University of Narowal Logo" />
                 <div>
-                    <h3 style="margin:0; font-size:1.05rem; font-weight:800; color:#0f172a; line-height:1.2;">Department Of Botany</h3>
+                    <h3 style="margin:0; font-size:1.05rem; font-weight:800; color:#0f172a; line-height:1.2;">Department Of Computer Science</h3>
                     <p style="margin:2px 0 0 0; font-size:0.8rem; font-weight:700; color:#059669;">University Of Narowal</p>
                 </div>
             </div>
@@ -1365,7 +1365,7 @@ def render_protected_dashboard(uon_logo_b64: str, nanstack_logo_b64: str, user: 
         <div class="brand-section" style="display:flex; align-items:center; gap:14px;">
             <img src="data:image/png;base64,{uon_logo_b64}" style="height:54px; width:auto; object-fit:contain; background:#ffffff; border-radius:8px; padding:3px; box-shadow:0 2px 6px rgba(0,0,0,0.08);" alt="University of Narowal Logo" />
             <div>
-                <h1 class="brand-title" style="margin:0; font-size:1.35rem; font-weight:800; color:#ffffff; line-height:1.2;">Department Of Botany</h1>
+                <h1 class="brand-title" style="margin:0; font-size:1.35rem; font-weight:800; color:#ffffff; line-height:1.2;">Department Of Computer Science</h1>
                 <p class="brand-subtitle" style="margin:2px 0 0 0; font-size:0.88rem; color:#a7f3d0; font-weight:700;">University Of Narowal</p>
             </div>
         </div>
@@ -1739,10 +1739,10 @@ def render_protected_dashboard(uon_logo_b64: str, nanstack_logo_b64: str, user: 
         <div class="footer-flex">
             <div class="footer-brand">
                 <span class="footer-brand-title">
-                    {ICONS['leaf']} AgriVision AI • <b>Department of Botany</b>
+                    {ICONS['leaf']} AgriVision AI • <b>Department of Computer Science</b>
                     <span style="font-size:0.75rem; color:#059669; font-weight:700; background:#ecfdf5; padding:2px 8px; border-radius:9999px;">Production Web App</span>
                 </span>
-                <span class="footer-brand-desc">{'شعبہ نباتیات • مصنوعی ذہانت اور ڈیپ لرننگ کے ذریعے پودوں کی غذائی کمی کی خودکار تشخیص' if is_urdu else 'Department of Botany • Deep Learning & Computer Vision for Precision Crop Nutrition'}</span>
+                <span class="footer-brand-desc">{'شعبہ کمپیوٹر سائنس • مصنوعی ذہانت اور ڈیپ لرننگ کے ذریعے پودوں کی غذائی کمی کی خودکار تشخیص' if is_urdu else 'Department of Computer Science • Deep Learning & Computer Vision for Precision Crop Nutrition'}</span>
             </div>
             <div class="footer-nanstack">
                 <img src="data:image/jpeg;base64,{nanstack_logo_b64}" class="nanstack-footer-logo" alt="Nanstack Logo" />
@@ -1752,7 +1752,7 @@ def render_protected_dashboard(uon_logo_b64: str, nanstack_logo_b64: str, user: 
             </div>
         </div>
         <div style="margin-top:1.25rem; padding-top:1rem; border-top:1px solid #f1f5f9; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; font-size:0.75rem; color:#94a3b8;">
-            <span>© 2026 AgriVision System • Department of Botany</span>
+            <span>© 2026 AgriVision System • Department of Computer Science</span>
             <span>AI Based Plant Nutrients Deficiency Detection</span>
         </div>
     </div>
