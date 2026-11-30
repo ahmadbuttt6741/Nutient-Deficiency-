@@ -85,12 +85,12 @@ streamlit run app/app.py
 
 ---
 
-## 🔐 Default Authentication Credentials
+## 🔐 Authentication Credentials
 
 | Role | Username / Email | Password |
 | :--- | :--- | :--- |
-| **Botany Admin / User** | `botany` (or `botany@agrivision.ai`) | `nanstack` |
-| **Chief Agronomist (Admin)** | `admin` (or `admin@agrivision.ai`) | `nanstack` |
-| **AI Researcher** | `researcher` (or `researcher@nanstack.tech`) | `nanstack` |
+| **Admin User** | `ahmad` (or `ahmad@agrivision.ai`) | `ahmad123` |
+| **Administrator** | `admin` (or `admin@agrivision.ai`) | `ahmad123` |
+| **AI Researcher** | `researcher` (or `researcher@nanstack.tech`) | `ahmad123` |
 
 # Nutient-Deficiency-

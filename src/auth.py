@@ -62,9 +62,10 @@ def init_db():
 
     # Ensure standard accounts with requested credentials exist and are up to date
     default_users = [
-        ("botany", "botany@agrivision.ai", "Botany Department (Admin)", "nanstack", "admin"),
-        ("admin", "admin@agrivision.ai", "Chief Agronomist (Admin)", "nanstack", "admin"),
-        ("researcher", "researcher@nanstack.tech", "Nanstack AI Researcher", "nanstack", "researcher")
+        ("ahmad", "ahmad@agrivision.ai", "Ahmad (Admin)", "ahmad123", "admin"),
+        ("botany", "botany@agrivision.ai", "Ahmad (Admin)", "ahmad123", "admin"),
+        ("admin", "admin@agrivision.ai", "Administrator", "ahmad123", "admin"),
+        ("researcher", "researcher@nanstack.tech", "AI Researcher", "ahmad123", "researcher")
     ]
     
     now = datetime.utcnow().isoformat()
