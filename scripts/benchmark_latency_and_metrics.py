@@ -1,4 +1,4 @@
-"""
+`"""
 Measures inference latency distributions (p50, p95, p99), throughput,
 and model size metrics on CPU.
 """
