@@ -1,7 +1,7 @@
 """
 AI Based Plant Nutrients Deficiency Detection
 Data Mining & Knowledge Discovery (KDD) Subject Presentation Platform
-Department of Computer Science, University of Narowal (BSCS Semester 5)
+Department of Computer Science, University of Narowal
 
 Includes:
 - Guest & Account Authentication (PBKDF2-SHA256)
@@ -758,7 +758,7 @@ def render_top_header(uon_logo_b64: str, right_html: str):
         f'<img src="data:image/png;base64,{uon_logo_b64}" class="clean-uon-logo" alt="University of Narowal Logo" />'
         '<div>'
         '<h2 class="clean-dept-name" style="color:#ffffff !important; margin:0;">Department Of Computer Science</h2>'
-        '<p class="clean-uni-name" style="color:#5eead4 !important; margin:3px 0 0 0;">University Of Narowal • BSCS Semester 5 (Data Mining)</p>'
+        '<p class="clean-uni-name" style="color:#5eead4 !important; margin:3px 0 0 0;">University Of Narowal • Data Mining</p>'
         '</div>'
         '</div>'
         f'<div class="clean-header-right">{clean_right}</div>'
@@ -772,7 +772,7 @@ def render_bottom_footer():
     footer_html = (
         '<div class="simple-footer">'
         '<div><b>AI Based Plant Nutrients Deficiency Detection</b> • Data Mining (KDD) Presentation</div>'
-        '<div>Department of Computer Science • University of Narowal • Semester 5</div>'
+        '<div>Department of Computer Science • University of Narowal</div>'
         '</div>'
     )
     st.markdown(footer_html, unsafe_allow_html=True)
@@ -909,7 +909,7 @@ def render_protected_dashboard(uon_logo_b64: str, user: dict):
 <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:10px 12px; margin-bottom:12px;">
 <div style="font-size:0.68rem; text-transform:uppercase; color:#64748b; font-weight:700;">Active Session</div>
 <div style="font-size:0.88rem; font-weight:700; color:#0f172a; margin-top:2px;">{user.get('full_name', 'Guest Presenter')}</div>
-<div style="font-size:0.74rem; font-weight:600; color:#0f766e;">Group: 1. Zohaib • 2. Sehar • 3. Alisha</div>
+<div style="font-size:0.74rem; font-weight:600; color:#0f766e;">Role: {user.get('role', 'guest').title()}</div>
 <a href="?logout=true" target="_self" class="sidebar-logout-btn">{ICONS['log_out']} <span>{'لاگ آؤٹ' if is_urdu else 'Exit / Switch User'}</span></a>
 </div>
 """, unsafe_allow_html=True)

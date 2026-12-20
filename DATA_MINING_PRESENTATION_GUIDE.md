@@ -1,8 +1,7 @@
 # Data Mining Subject Presentation & Viva Guide
 **Project Title:** AI Based Plant Nutrients Deficiency Detection  
-**Course:** Data Mining (BSCS Semester 5)  
+**Course:** Data Mining  
 **Institution:** Department of Computer Science, University of Narowal  
-**Group Members:** 1. Zohaib • 2. Sehar • 3. Alisha  
 
 ---
 
